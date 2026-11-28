@@ -1,0 +1,7 @@
+/target/
+/.queri-demo/
+*.sqlite*
+.env
+.env.*
+__pycache__/
+.DS_Store

@@ -1,0 +1,18 @@
+[package]
+name = "queri-demo"
+version = "0.1.0"
+edition = "2024"
+publish = false
+description = "A local, bounded QUERi demonstration"
+
+[workspace]
+
+[features]
+default = []
+live = ["dep:reqwest", "dep:serde_json"]
+
+[dependencies]
+rusqlite = { version = "0.40.1", features = ["bundled"] }
+tokio = { version = "1", features = ["rt", "macros", "time", "signal", "sync"] }
+reqwest = { version = "0.12.28", default-features = false, features = ["native-tls", "json"], optional = true }
+serde_json = { version = "1", optional = true }
